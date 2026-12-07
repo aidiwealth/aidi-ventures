@@ -43,7 +43,7 @@
 <script setup lang="ts">
 interface Feature { company: string; person: string; role: string; photo: string; headline: string; label: string; names: string[]; pos?: string; tag?: string }
 const FEATURED: Feature[] = [
-  { company: 'Formal', person: 'Mokhtar Bacha', role: 'CEO', photo: 'formal-mokhtar.jpg', tag: 'Exit', headline: 'Trusted by Notion, Lovable, Mercury, Asana, Decagon, Cursor and Granola.', label: 'Backed by', names: ['a16z', 'Thrive Capital', 'Y Combinator'] },
+  { company: 'Formal', person: 'Mokhtar Bacha', role: 'CEO', photo: 'formal-mokhtar.jpg', tag: 'Exited', headline: 'Trusted by Notion, Lovable, Mercury, Asana, Decagon, Cursor and Granola.', label: 'Backed by', names: ['a16z', 'Thrive Capital', 'Y Combinator'] },
   { company: 'Termii', person: 'Idowu Atinuke', role: 'COO', photo: 'termii-atinuke-idowu.jpg', headline: "Named one of Africa's fastest-growing companies by the Financial Times in 2025 and 2026.", label: 'Backed by', names: ['Fintech Collective', 'Y Combinator'] },
   { company: 'Bumpa', person: 'Kelvin Umechukwu', role: 'CEO', photo: 'bumpa-kelvin-umechukwu.jpg', headline: "Top 10 finalist, Africa's Business Heroes 2026 (7th edition).", label: 'Backed by', names: ['Base10'] }
 ]
